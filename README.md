@@ -4,6 +4,7 @@
 
 I build and deliver autonomous mobile robots for factories. At **AI Robotics (South Korea)** I work on our own AMR platform end to end: navigation on ROS 2, the fleet and plant software around it, and on-site commissioning on a running production line.
 
+- 🎓 M.Tech, Robotics and Automation · B.E., Mechatronics Engineering
 - 📍 Osan, South Korea · open to robotics software, AMR and automation roles in Korea and abroad
 - 🏭 2 industrial automation projects delivered with my team, including the **EcoPlastics** AMR deployment
 <!-- - 🌐 Portfolio: add the link here once the portfolio site is live -->
@@ -39,9 +40,29 @@ I build and deliver autonomous mobile robots for factories. At **AI Robotics (So
 - **Sensors:** 2D LiDAR, IMU, depth cameras, PGV cameras, GPS, radar
 - **Software:** Node.js, MySQL, FastAPI, WebSockets, PyQt, Git, Gazebo, Isaac Sim
 
-## Earlier work
+## Experience
 
-M.Tech in Robotics and Automation (exoskeleton kinematics, ROS 1) · embedded rehabilitation device at Manipal Institute of Technology (patent application filed) · ROS practice projects: [restaurant_server_robot](https://github.com/suryaprakash-V520S-08IKL/restaurant_server_robot), [butler_robot](https://github.com/suryaprakash-V520S-08IKL/butler_robot)
+| Period | Role | Where |
+|---|---|---|
+| Aug 2025 – present | **Robotics Software Engineer, AMR Development** | AI Robotics, South Korea (remote Aug 2025 – Feb 2026, on site since Mar 2026) |
+| May 2024 – Jun 2025 | **Project Associate-II** | Manipal Institute of Technology (MAHE), DST-MAHE MIDAS Hub, India |
+| Sep 2023 – Apr 2024 | **Project Engineer, 3D Visualizer** | COS Consultancy Services, Madurai, India |
+
+- **AI Robotics:** own AMR navigation stack, swerve-drive AMR, fleet and ACS integration, operator software and on-site commissioning (details above)
+- **Manipal Institute of Technology:** embedded rehabilitation device for hand-function assessment with ESP32, IMUs and FSR arrays (patent application filed); stereo cameras, IMU and force sensors integrated with ROS and RViz
+- **COS Consultancy Services:** 3D architectural models, walkthroughs and renderings from 2D drawings
+
+## Education
+
+- 🎓 **M.Tech, Robotics and Automation** · Amrita Vishwa Vidyapeetham, Amritapuri, Kerala · 2021 – 2023 · First Class
+  Thesis: *Kinematic Analysis of Lower Limb Exoskeleton* (Denavit-Hartenberg model, gait simulation in ADAMS View, Python), published as a research paper. Built on ROS 1.
+- 🎓 **B.E., Mechatronics Engineering** · Kamaraj College of Engineering and Technology (Anna University), Madurai · 2017 – 2021 · First Class
+
+## Other projects
+
+- Warehouse and service robot simulation in Gazebo with Nav2 multi-waypoint routing (ROS 2 Humble): [restaurant_server_robot](https://github.com/suryaprakash-V520S-08IKL/restaurant_server_robot)
+- Restaurant butler robot with custom messages and table navigation (ROS Noetic): [butler_robot](https://github.com/suryaprakash-V520S-08IKL/butler_robot)
+- Vision-based Follow-Me robot with MediaPipe person tracking and cascaded PID
 
 ## Contact
 
