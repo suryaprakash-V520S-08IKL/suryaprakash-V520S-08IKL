@@ -2,7 +2,7 @@
 
 **Robotics Software Engineer · AMR Navigation (ROS 2 / Nav2) · Fleet & Plant Integration · Osan, South Korea**
 
-Robotics software engineer with 3 years of experience. I build and deliver autonomous mobile robots for factories: at **AI Robotics (South Korea)** I work on our own AMR platform end to end, from ROS 2 navigation to the fleet and plant software around it, and commission the robots on a running production line.
+Robotics software engineer with 3+ years of experience, including 2.5+ years in robotics. At **AI Robotics (South Korea)** I build and deliver autonomous mobile robots for factories: our own AMR platform end to end, from ROS 2 navigation to the fleet and plant software around it, commissioned on the customer's factory floor.
 
 - 🎓 M.Tech, Robotics and Automation (Amrita Vishwa Vidyapeetham)
 - 🏭 2 industrial automation projects delivered with my team, including the AMR deployment for customer **EcoPlastics**
@@ -13,12 +13,12 @@ Robotics software engineer with 3 years of experience. I build and deliver auton
 
 ## Current work: AI Robotics (Aug 2025 – present)
 
-**EcoPlastics AMR deployment:** site mapping, sensor calibration, navigation tuning and commissioning of AMRs that move racks on a live production floor.
+**EcoPlastics AMR deployment:** site mapping, sensor calibration, navigation tuning and commissioning of AMRs that move racks at the customer's plant.
 
-- **In-house navigation stack on ROS 2 Humble and Nav2:** SLAM Toolbox mapping, AMCL + EKF localization and Costmap2D; Smac planners (2D, Hybrid-A\*, State Lattice) with MPPI, Regulated Pure Pursuit and DWB controllers; Behavior Trees and SMACH for task flow and recovery
+- **In-house navigation stack on ROS 2 Humble and Nav2:** SLAM Toolbox mapping, AMCL + EKF localization and Costmap2D; planners (Smac 2D, Hybrid-A\*, State Lattice, NavFn, Theta\*) and controllers (MPPI, Regulated Pure Pursuit, DWB) evaluated and tuned for the site; Behavior Trees and SMACH for task flow and recovery
 - **PGV positioning and rack handling:** a downward PGV camera reads floor QR tags for precise positioning, and an upward PGV camera reads the rack tag to identify and align the rack before the robot lifts and places it
-- **Four-wheel swerve-drive AMR:** kinematic model, URDF and ros2_control interface that map each `/cmd_vel` to 4 steering + 4 drive actuators
-- **Fleet management:** multi-robot traffic control and mission dispatch through the ACS, communicating over MQTT
+- **Four-wheel swerve-drive AMR:** kinematic model, URDF and ros2_control interface that convert each `/cmd_vel` into commands for 4 steering and 4 drive actuators
+- **Fleet management:** built multi-robot traffic control and mission dispatch, coordinated through the ACS over MQTT
 - **Plant integration:** PLC interfaces, digital I/O and PIO handshakes, plus BMS and charger feedback
 - **Backend and operator software:** Node.js API server storing robot data in MySQL, operator GUIs and a desktop application delivered on the customer's laptop
 - **Perception:** YOLO object detection with Intel depth cameras; a Follow-Me robot with MediaPipe person tracking and cascaded PID
@@ -40,7 +40,9 @@ Embedded rehabilitation device for hand-function assessment with ESP32, IMUs and
 **M.Tech, Robotics and Automation** · Amrita Vishwa Vidyapeetham, Amritapuri, Kerala · 2021 – 2023 · First Class
 - Thesis: *Kinematic Analysis of Lower Limb Exoskeleton*: Denavit-Hartenberg model, gait simulation in ADAMS View, motion profiles in Python; published as a research paper
 - Coursework: Autonomous Robots, Humanoid Robotics, Machine Learning, Artificial Intelligence, Digital Image Processing
-- Used ROS 1 throughout the programme
+- Used ROS 1 throughout the program, including the thesis work
+
+**B.E. (Bachelor of Engineering), Mechatronics Engineering** · Kamaraj College of Engineering and Technology (Anna University), Madurai · 2017 – 2021 · First Class
 
 ## Tech stack
 
@@ -58,7 +60,7 @@ Embedded rehabilitation device for hand-function assessment with ESP32, IMUs and
 - **Sensors:** 2D LiDAR, IMU, depth cameras, PGV cameras, GPS, radar
 - **Software and tools:** FastAPI, WebSockets, PyQt, Git, Gazebo, Isaac Sim
 
-## Other projects
+## Personal ROS practice projects (2025)
 
 - [restaurant_server_robot](https://github.com/suryaprakash-V520S-08IKL/restaurant_server_robot): restaurant service robot in Gazebo with Nav2 multi-waypoint navigation (ROS 2 Humble)
 - [butler_robot](https://github.com/suryaprakash-V520S-08IKL/butler_robot): restaurant butler robot with custom messages and table navigation (ROS Noetic)
